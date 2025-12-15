@@ -1,0 +1,233 @@
+{% extends "base.html" %}
+{% block title %}About Jarvis AI — Smart Desktop Assistant{% endblock %}
+
+{% block content %}
+
+<style>
+  /* Page styles (keeps with base variables) */
+  .about-grid { display:grid; grid-template-columns: 1fr 460px; gap:22px; align-items:start; }
+  @media (max-width: 991px) { .about-grid { grid-template-columns: 1fr; } }
+
+  .about-hero, .faq-card, .highlight-card, .carousel-card {
+    background: var(--glass);
+    border:1px solid var(--glass-border);
+    border-radius:12px;
+    padding:18px;
+    box-shadow: var(--shadow-weak);
+    transition: transform .18s, box-shadow .18s;
+  }
+  .about-hero:hover, .faq-card:hover, .highlight-card:hover, .carousel-card:hover { transform: translateY(-4px); }
+
+  .section-title { font-weight:700; font-size:1.8rem; margin-bottom:8px; color:var(--text); }
+  .lead.small-muted { color:var(--muted); }
+
+  .faq-item { border-radius:10px; padding:12px; margin-bottom:10px; background:transparent; transition: background .2s, transform .12s; cursor:pointer; }
+  .faq-item:hover { background: rgba(0,0,0,0.03); transform: translateY(-3px); }
+  .faq-question { font-weight:700; font-size:1rem; display:flex; justify-content:space-between; align-items:center; gap:8px; }
+  .faq-answer { margin-top:8px; color:var(--muted); display:none; }
+
+  /* carousel */
+  .carousel-card .carousel-inner { border-radius:10px; overflow:hidden; }
+  .carousel-card .slide-img { width:100%; height:260px; object-fit:cover; display:block; }
+  @media (max-width: 1200px) { .carousel-card .slide-img { height:220px; } }
+  @media (max-width: 768px) { .carousel-card .slide-img { height:180px; } }
+
+  /* features stack */
+  .feature-list { display:grid; gap:12px; margin-top:14px; }
+  .feature-pill { display:flex; gap:10px; align-items:flex-start; }
+
+  .cta-row { display:flex; gap:10px; margin-top:18px; flex-wrap:wrap; }
+  .cta-row .btn { min-width:140px; }
+
+  /* small helper - accessible focus */
+  .faq-item:focus { outline: 3px solid rgba(46,230,182,0.14); outline-offset:2px; }
+
+</style>
+
+<div class="about-grid">
+  <!-- LEFT: About + FAQ -->
+  <div>
+    <div class="about-hero mb-3">
+      <h2 class="section-title">About Jarvis AI</h2>
+      <p class="lead small-muted">
+        Jarvis AI is a next-generation, locally-powered assistant that helps you control your desktop and browser with natural language.
+        It is privacy-focused, extensible, and built to automate tasks — from opening apps and searching websites to playing music and taking screenshots.
+      </p>
+
+      <div class="feature-list">
+        <div class="feature-pill">
+          <div style="width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:grid;place-items:center;color:white;font-size:18px;">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <div>
+            <strong>Local-first & Private</strong>
+            <div class="small-muted">Runs on your machine. Optional AI integrations — you choose what to enable.</div>
+          </div>
+        </div>
+
+        <div class="feature-pill">
+          <div style="width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,var(--accent-2),#ffd166);display:grid;place-items:center;color:white;font-size:18px;">
+            <i class="fa-solid fa-microphone-lines"></i>
+          </div>
+          <div>
+            <strong>Voice & Text Control</strong>
+            <div class="small-muted">Use browser or system mic, or type — Jarvis understands both spoken and written commands.</div>
+          </div>
+        </div>
+
+        <div class="feature-pill">
+          <div style="width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,#63aef3,#2ee6b6);display:grid;place-items:center;color:white;font-size:18px;">
+            <i class="fa-solid fa-code-branch"></i>
+          </div>
+          <div>
+            <strong>Extensible</strong>
+            <div class="small-muted">Add new site modules, automations, or integrations via simple code additions.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/"><i class="fa-brands fa-github me-1"></i>View on GitHub</a>
+        <a class="btn btn-outline-secondary" href="/contact"><i class="fa-solid fa-headset me-1"></i>Contact Support</a>
+      </div>
+    </div>
+
+    <!-- FAQ card -->
+    <div class="faq-card">
+      <h4 class="fw-bold mb-2">Frequently Asked Questions</h4>
+      <p class="small-muted mb-3">Tap a question to expand the answer. Click again to close.</p>
+
+      <div id="faqList" role="list">
+        <div class="faq-item" tabindex="0" data-open="false">
+          <div class="faq-question">
+            <span>How do I enable voice assistant?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            Ensure your browser has microphone permission (Chrome/Edge recommended). Click the mic icon and speak. Server-side voice needs <code>speech_recognition</code> and <code>pyttsx3</code> installed.
+          </div>
+        </div>
+
+        <div class="faq-item" tabindex="0" data-open="false">
+          <div class="faq-question">
+            <span>Can Jarvis control websites like YouTube or LinkedIn?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            Yes — Jarvis uses Selenium (when available) to open pages, type searches, and interact with public pages. For actions behind login you should use a browser profile with an active session.
+          </div>
+        </div>
+
+        <div class="faq-item" tabindex="0" data-open="false">
+          <div class="faq-question">
+            <span>Is my data sent to cloud AI providers?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            Not by default. AI integrations (Gemini/OpenAI) are optional. You control API keys — Jarvis can run fully offline for local automations.
+          </div>
+        </div>
+
+        <div class="faq-item" tabindex="0" data-open="false">
+          <div class="faq-question">
+            <span>How do I extend Jarvis with new commands?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            Add handlers in the backend for new phrases or write site-specific Selenium modules. The codebase is modular — check the README on GitHub for examples.
+          </div>
+        </div>
+
+        <div class="faq-item" tabindex="0" data-open="false">
+          <div class="faq-question">
+            <span>How can I clear logs?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            Clearing logs requires an admin token set as an environment variable. This protects against accidental or malicious clearing.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT: Carousel + illustration -->
+  <div>
+    <div class="carousel-card mb-3">
+      <div class="d-flex justify-content-between align-items-center mb-2">
+        <strong>Gallery</strong>
+        <small class="small-muted">Snapshots & demos</small>
+      </div>
+
+      <div id="aboutCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3800">
+        <div class="carousel-inner">
+          <div class="carousel-item active text-center">
+            <img src="/static/images/about-1.jpeg" alt="About image 1"
+                 class="slide-img" />
+          </div>
+          <div class="carousel-item text-center">
+            <img src="/static/images/about-2.jpeg" alt="About image 2"
+                 class="slide-img" />
+          </div>
+          <div class="carousel-item text-center">
+            <img src="/static/images/about-3.jpeg" alt="About image 3"
+                 class="slide-img" />
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#aboutCarousel" data-bs-slide="prev" aria-label="Previous">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#aboutCarousel" data-bs-slide="next" aria-label="Next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="highlight-card">
+      <h5 class="mb-2">Want to extend Jarvis?</h5>
+      <p class="small-muted mb-2">Add new commands, integrate APIs, or connect hardware. The codebase is modular and friendly for developers.</p>
+      <div class="d-flex gap-2 flex-wrap">
+        <a class="btn btn-primary" href="https://github.com/"><i class="fa-brands fa-github me-1"></i>View on GitHub</a>
+        <a class="btn btn-outline-secondary" href="/contact"><i class="fa-solid fa-envelope me-1"></i>Contact Support</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ interactivity (toggle answers) -->
+<script>
+  (function(){
+    const faqList = document.getElementById('faqList');
+    if (!faqList) return;
+    faqList.querySelectorAll('.faq-item').forEach(item => {
+      item.addEventListener('click', (e) => {
+        const open = item.dataset.open === 'true';
+        // close others (accordion behavior)
+        faqList.querySelectorAll('.faq-item').forEach(i => {
+          i.dataset.open = 'false';
+          i.querySelector('.faq-answer').style.display = 'none';
+          i.querySelector('.fa-chevron-down').style.transform = 'rotate(0deg)';
+        });
+        if (!open) {
+          item.dataset.open = 'true';
+          const a = item.querySelector('.faq-answer');
+          if (a) a.style.display = 'block';
+          const icon = item.querySelector('.fa-chevron-down');
+          if (icon) icon.style.transform = 'rotate(180deg)';
+        } else {
+          item.dataset.open = 'false';
+        }
+      });
+      // keyboard accessible
+      item.addEventListener('keydown', (ev) => {
+        if (ev.key === 'Enter' || ev.key === ' ') {
+          ev.preventDefault();
+          item.click();
+        }
+      });
+    });
+  })();
+</script>
+
+{% endblock %}

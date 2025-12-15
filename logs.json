@@ -1,0 +1,984 @@
+[
+  {
+    "ts": 1765262755,
+    "type": "text",
+    "command": "open YouTube"
+  },
+  {
+    "ts": 1765262758,
+    "type": "reply",
+    "command": "open YouTube",
+    "reply": "I cannot reach any AI service right now."
+  },
+  {
+    "ts": 1765262773,
+    "type": "text",
+    "command": "blue picture"
+  },
+  {
+    "ts": 1765262778,
+    "type": "reply",
+    "command": "blue picture",
+    "reply": "Blue Moon is a 2025 American biographical comedy-drama film directed by Richard Linklater and written by Robert Kaplow, inspired by the letters of Lorenz Hart and Elizabeth Weiland. The film stars Ethan Hawke, Margaret Qualley, Bobby Cannavale, and Andrew Scott."
+  },
+  {
+    "ts": 1765269648,
+    "type": "system",
+    "command": "voice_disabled_on_start"
+  },
+  {
+    "ts": 1765269772,
+    "type": "system",
+    "command": "voice_disabled_on_start"
+  },
+  {
+    "ts": 1765269797,
+    "type": "text",
+    "command": "open YouTube"
+  },
+  {
+    "ts": 1765269801,
+    "type": "reply",
+    "command": "open YouTube",
+    "reply": "I cannot reach any AI service right now."
+  },
+  {
+    "ts": 1765269979,
+    "type": "text",
+    "command": "open YouTube"
+  },
+  {
+    "ts": 1765269981,
+    "type": "reply",
+    "command": "open YouTube",
+    "reply": "I cannot reach any AI service right now."
+  },
+  {
+    "ts": 1765270002,
+    "type": "text",
+    "command": "open youtube"
+  },
+  {
+    "ts": 1765270002,
+    "type": "text",
+    "command": "open youtube"
+  },
+  {
+    "ts": 1765270002,
+    "type": "text",
+    "command": "open youtube"
+  },
+  {
+    "ts": 1765270004,
+    "type": "text",
+    "command": "open youtube"
+  },
+  {
+    "ts": 1765270004,
+    "type": "text",
+    "command": "open youtube"
+  },
+  {
+    "ts": 1765270004,
+    "type": "text",
+    "command": "open youtube"
+  },
+  {
+    "ts": 1765270006,
+    "type": "reply",
+    "command": "open youtube",
+    "reply": "I cannot reach any AI service right now."
+  },
+  {
+    "ts": 1765270006,
+    "type": "reply",
+    "command": "open youtube",
+    "reply": "I cannot reach any AI service right now."
+  },
+  {
+    "ts": 1765270006,
+    "type": "reply",
+    "command": "open youtube",
+    "reply": "I cannot reach any AI service right now."
+  },
+  {
+    "ts": 1765270006,
+    "type": "reply",
+    "command": "open youtube",
+    "reply": "I cannot reach any AI service right now."
+  },
+  {
+    "ts": 1765270006,
+    "type": "reply",
+    "command": "open youtube",
+    "reply": "I cannot reach any AI service right now."
+  },
+  {
+    "ts": 1765270006,
+    "type": "reply",
+    "command": "open youtube",
+    "reply": "I cannot reach any AI service right now."
+  },
+  {
+    "ts": 1765270307,
+    "type": "text",
+    "command": "open YouTube"
+  },
+  {
+    "ts": 1765270310,
+    "type": "reply",
+    "command": "open YouTube",
+    "reply": "I cannot reach any AI service right now."
+  },
+  {
+    "ts": 1765270315,
+    "type": "voice",
+    "command": "open youtube"
+  },
+  {
+    "ts": 1765270315,
+    "type": "action",
+    "command": "open youtube",
+    "reply": "Opened https://www.youtube.com"
+  },
+  {
+    "ts": 1765270336,
+    "type": "text",
+    "command": "open YouTube and search Madhur"
+  },
+  {
+    "ts": 1765270338,
+    "type": "voice",
+    "command": "open youtube and search mathur"
+  },
+  {
+    "ts": 1765270338,
+    "type": "action",
+    "command": "search open youtube and  mathur",
+    "reply": "Opened browser for open youtube and  mathur"
+  },
+  {
+    "ts": 1765270340,
+    "type": "reply",
+    "command": "open YouTube and search Madhur",
+    "reply": "Pichai Sundararajan (born June 10, 1972), better known as Sundar Pichai (pronounced: ), is an Indian-American business executive. He is the chief executive officer (CEO) of Alphabet Inc."
+  },
+  {
+    "ts": 1765270415,
+    "type": "voice",
+    "command": "are bhai thanda lage"
+  },
+  {
+    "ts": 1765270419,
+    "type": "reply",
+    "command": "are bhai thanda lage",
+    "reply": "I cannot reach any AI service right now."
+  },
+  {
+    "ts": 1765270656,
+    "type": "voice",
+    "command": "change the text"
+  },
+  {
+    "ts": 1765270660,
+    "type": "reply",
+    "command": "change the text",
+    "reply": "The I Ching or Yijing (Chinese: 易經 Mandarin pronunciation:[î tɕíŋ] ), usually translated Book of Changes or Classic of Changes, is an ancient Chinese divination text that is among the oldest of the Chinese classics. The I Ching was originally a divination manual in the Western Zhou period (1000–750 BCE)."
+  },
+  {
+    "ts": 1765271055,
+    "type": "voice",
+    "command": "rajkot"
+  },
+  {
+    "ts": 1765271060,
+    "type": "reply",
+    "command": "rajkot",
+    "reply": "Rajkot (Hindi: [ˈraːdʒkoːʈ] ) is the fourth-largest city in the western Indian state of Gujarat, after Ahmedabad, Surat, and Vadodara. It is in the centre of the Saurashtra region of Gujarat."
+  },
+  {
+    "ts": 1765271085,
+    "type": "text",
+    "command": "open YouTube"
+  },
+  {
+    "ts": 1765271088,
+    "type": "reply",
+    "command": "open YouTube",
+    "reply": "I cannot reach any AI service right now."
+  },
+  {
+    "ts": 1765271122,
+    "type": "text",
+    "command": "open YouTube"
+  },
+  {
+    "ts": 1765271123,
+    "type": "reply",
+    "command": "open YouTube",
+    "reply": "I cannot reach any AI service right now."
+  },
+  {
+    "ts": 1765271127,
+    "type": "voice",
+    "command": "open youtube"
+  },
+  {
+    "ts": 1765271127,
+    "type": "action",
+    "command": "open youtube",
+    "reply": "Opened https://www.youtube.com"
+  },
+  {
+    "ts": 1765271146,
+    "type": "text",
+    "command": "open Google"
+  },
+  {
+    "ts": 1765271147,
+    "type": "voice",
+    "command": "open google"
+  },
+  {
+    "ts": 1765271147,
+    "type": "action",
+    "command": "open google",
+    "reply": "Opened https://www.google.com"
+  },
+  {
+    "ts": 1765271151,
+    "type": "reply",
+    "command": "open Google",
+    "reply": "Google LLC ( , GOO-gəl) is an American multinational technology corporation focused on information technology, online advertising, search engine technology, email, cloud computing, software, quantum computing, e-commerce, consumer electronics, and artificial intelligence (AI). It has been referred to as \"the most powerful company in the world\" by BBC, and is one of the world's most valuable brands."
+  },
+  {
+    "ts": 1765271186,
+    "type": "voice",
+    "command": "weather"
+  },
+  {
+    "ts": 1765271192,
+    "type": "reply",
+    "command": "weather",
+    "reply": "In English, the interrogative words (sometimes known as \"wh words\") may be divided into those associated with asking open-ended questions (how, what, when, where, which, who, whom, whose, and why, all of which also have -ever forms, e.g., whatever) and those associated with asking closed-ended questions (whether and if).\nThe main role of these words is to mark a clause as interrogative."
+  },
+  {
+    "ts": 1765271202,
+    "type": "text",
+    "command": "time"
+  },
+  {
+    "ts": 1765271202,
+    "type": "text",
+    "command": "time"
+  },
+  {
+    "ts": 1765271202,
+    "type": "text",
+    "command": "time"
+  },
+  {
+    "ts": 1765271207,
+    "type": "reply",
+    "command": "time",
+    "reply": "The is a grammatical article in English, denoting nouns that are already or about to be mentioned, under discussion, implied or otherwise presumed familiar to listeners, readers, or speakers. It is the definite article in English."
+  },
+  {
+    "ts": 1765271208,
+    "type": "reply",
+    "command": "time",
+    "reply": "The is a grammatical article in English, denoting nouns that are already or about to be mentioned, under discussion, implied or otherwise presumed familiar to listeners, readers, or speakers. It is the definite article in English."
+  },
+  {
+    "ts": 1765271208,
+    "type": "reply",
+    "command": "time",
+    "reply": "The is a grammatical article in English, denoting nouns that are already or about to be mentioned, under discussion, implied or otherwise presumed familiar to listeners, readers, or speakers. It is the definite article in English."
+  },
+  {
+    "ts": 1765271986,
+    "type": "voice",
+    "command": "play video"
+  },
+  {
+    "ts": 1765271992,
+    "type": "action",
+    "command": "play video",
+    "reply": "Playing video on YouTube"
+  },
+  {
+    "ts": 1765274261,
+    "type": "voice",
+    "command": "open youtube and search"
+  },
+  {
+    "ts": 1765274261,
+    "type": "action",
+    "command": "open site youtube",
+    "reply": ""
+  },
+  {
+    "ts": 1765274263,
+    "type": "text",
+    "command": "open YouTube and search"
+  },
+  {
+    "ts": 1765274266,
+    "type": "reply",
+    "command": "search",
+    "reply": "Research is creative and systematic work undertaken to increase the stock of knowledge. It involves the collection, organization, and analysis of evidence to increase understanding of a topic, characterized by a particular attentiveness to controlling sources of bias and error."
+  },
+  {
+    "ts": 1765274269,
+    "type": "reply",
+    "command": "open YouTube and search",
+    "reply": "YouTube  is an American social media and online video sharing platform owned by Google. YouTube was founded on February 14, 2005, by Chad Hurley, Jawed Karim, and Steve Chen, who were former employees of PayPal."
+  },
+  {
+    "ts": 1765274277,
+    "type": "text",
+    "command": "open YouTube and search"
+  },
+  {
+    "ts": 1765274277,
+    "type": "reply",
+    "command": "open YouTube and search",
+    "reply": "YouTube  is an American social media and online video sharing platform owned by Google. YouTube was founded on February 14, 2005, by Chad Hurley, Jawed Karim, and Steve Chen, who were former employees of PayPal."
+  },
+  {
+    "ts": 1765274281,
+    "type": "voice",
+    "command": "open youtube and search"
+  },
+  {
+    "ts": 1765274281,
+    "type": "action",
+    "command": "open site youtube",
+    "reply": ""
+  },
+  {
+    "ts": 1765274282,
+    "type": "reply",
+    "command": "search",
+    "reply": "Research is creative and systematic work undertaken to increase the stock of knowledge. It involves the collection, organization, and analysis of evidence to increase understanding of a topic, characterized by a particular attentiveness to controlling sources of bias and error."
+  },
+  {
+    "ts": 1765274300,
+    "type": "text",
+    "command": "open YouTube and search hello world"
+  },
+  {
+    "ts": 1765274304,
+    "type": "reply",
+    "command": "open YouTube and search hello world",
+    "reply": "YouTube is an American online video-sharing platform headquartered in San Bruno, California, founded by three former PayPal employees—Chad Hurley, Steve Chen, and Jawed Karim—in February 2005. Google bought the site in November 2006 for US$1.65 billion, since which it operates as one of Google's subsidiaries."
+  },
+  {
+    "ts": 1765274349,
+    "type": "voice",
+    "command": "are theek ho yaar to bhavishya"
+  },
+  {
+    "ts": 1765274352,
+    "type": "action",
+    "command": "search are theek ho yaar to bhavishya",
+    "reply": ""
+  },
+  {
+    "ts": 1765274384,
+    "type": "voice",
+    "command": "hota hai"
+  },
+  {
+    "ts": 1765274390,
+    "type": "reply",
+    "command": "hota hai",
+    "reply": "Kuch Kuch Hota Hai (transl. Something Happens) is a 1998 Indian Hindi-language romantic comedy-drama film written and directed by Karan Johar, in his directorial debut, and produced by his father Yash Johar."
+  },
+  {
+    "ts": 1765274426,
+    "type": "text",
+    "command": "open YouTube and search Sanam Teri"
+  },
+  {
+    "ts": 1765274431,
+    "type": "reply",
+    "command": "open YouTube and search Sanam Teri",
+    "reply": "\"Pasoori\" (Punjabi: بھسوڑی, lit. 'difficulty/trouble', IPA: [pə˥.suː˥˩.ɽiː]) is a Punjabi and Urdu-language single by Pakistani singers Ali Sethi and debutant Shae Gill. It was released on 6 February 2022 as the sixth song of season 14 (episode two) of Coke Studio Pakistan and was subsequently released on YouTube on 7 February 2022."
+  },
+  {
+    "ts": 1765274516,
+    "type": "text",
+    "command": "open YouTube and search Sanam Teri"
+  },
+  {
+    "ts": 1765274516,
+    "type": "reply",
+    "command": "open YouTube and search Sanam Teri",
+    "reply": "\"Pasoori\" (Punjabi: بھسوڑی, lit. 'difficulty/trouble', IPA: [pə˥.suː˥˩.ɽiː]) is a Punjabi and Urdu-language single by Pakistani singers Ali Sethi and debutant Shae Gill. It was released on 6 February 2022 as the sixth song of season 14 (episode two) of Coke Studio Pakistan and was subsequently released on YouTube on 7 February 2022."
+  },
+  {
+    "ts": 1765274521,
+    "type": "text",
+    "command": "play music"
+  },
+  {
+    "ts": 1765274521,
+    "type": "text",
+    "command": "play music"
+  },
+  {
+    "ts": 1765274521,
+    "type": "text",
+    "command": "play music"
+  },
+  {
+    "ts": 1765274526,
+    "type": "reply",
+    "command": "play music",
+    "reply": "\"Play My Music\" is a song by the American pop rock band Jonas Brothers. The song was released as the band's second single from the soundtrack album Camp Rock."
+  },
+  {
+    "ts": 1765274527,
+    "type": "reply",
+    "command": "play music",
+    "reply": "\"Play My Music\" is a song by the American pop rock band Jonas Brothers. The song was released as the band's second single from the soundtrack album Camp Rock."
+  },
+  {
+    "ts": 1765274527,
+    "type": "reply",
+    "command": "play music",
+    "reply": "\"Play My Music\" is a song by the American pop rock band Jonas Brothers. The song was released as the band's second single from the soundtrack album Camp Rock."
+  },
+  {
+    "ts": 1765274738,
+    "type": "voice",
+    "command": "vidmate"
+  },
+  {
+    "ts": 1765274741,
+    "type": "action",
+    "command": "search vidmate",
+    "reply": ""
+  },
+  {
+    "ts": 1765274908,
+    "type": "text",
+    "command": "open YouTube and search"
+  },
+  {
+    "ts": 1765274910,
+    "type": "voice",
+    "command": "search sanam teri kasam"
+  },
+  {
+    "ts": 1765274910,
+    "type": "action",
+    "command": "search teri kasam",
+    "reply": ""
+  },
+  {
+    "ts": 1765274913,
+    "type": "reply",
+    "command": "open YouTube and search",
+    "reply": "YouTube  is an American social media and online video sharing platform owned by Google. YouTube was founded on February 14, 2005, by Chad Hurley, Jawed Karim, and Steve Chen, who were former employees of PayPal."
+  },
+  {
+    "ts": 1765274938,
+    "type": "text",
+    "command": "open YouTube and search sanam teri casam"
+  },
+  {
+    "ts": 1765274940,
+    "type": "reply",
+    "command": "open YouTube and search sanam teri casam",
+    "reply": "I cannot reach any AI service right now."
+  },
+  {
+    "ts": 1765274945,
+    "type": "text",
+    "command": "open YouTube and search sanam teri casam"
+  },
+  {
+    "ts": 1765274947,
+    "type": "reply",
+    "command": "open YouTube and search sanam teri casam",
+    "reply": "I cannot reach any AI service right now."
+  },
+  {
+    "ts": 1765274960,
+    "type": "text",
+    "command": "open youtube"
+  },
+  {
+    "ts": 1765274963,
+    "type": "reply",
+    "command": "open youtube",
+    "reply": "I cannot reach any AI service right now."
+  },
+  {
+    "ts": 1765445573,
+    "type": "system",
+    "command": "server_voice_start",
+    "reply": "started"
+  },
+  {
+    "ts": 1765445576,
+    "type": "system",
+    "command": "server_voice_stop",
+    "reply": "stopping"
+  },
+  {
+    "ts": 1765445604,
+    "type": "text",
+    "command": "open YouTube"
+  },
+  {
+    "ts": 1765445607,
+    "type": "reply",
+    "command": "open YouTube",
+    "reply": "I cannot reach any AI service right now."
+  },
+  {
+    "ts": 1765445831,
+    "type": "text",
+    "command": "open YouTube"
+  },
+  {
+    "ts": 1765445834,
+    "type": "system",
+    "command": "ai_fallback",
+    "reply": "Gemini library not loaded. / Gemini API key present. / Last Gemini error: genai library not imported"
+  },
+  {
+    "ts": 1765445834,
+    "type": "reply",
+    "command": "open YouTube",
+    "reply": "I cannot reach any AI service right now. (Gemini library not loaded. / Gemini API key present. / Last Gemini error: genai library not imported)"
+  },
+  {
+    "ts": 1765446102,
+    "type": "text",
+    "command": "Open Youtube"
+  },
+  {
+    "ts": 1765446107,
+    "type": "reply",
+    "command": "Open Youtube",
+    "reply": "Opening YouTube now. What would you like to watch?"
+  },
+  {
+    "ts": 1765446118,
+    "type": "text",
+    "command": "Sanam Teri Kasam"
+  },
+  {
+    "ts": 1765446125,
+    "type": "reply",
+    "command": "Sanam Teri Kasam",
+    "reply": "Sanam Teri Kasam (transl. Swear on you, my beloved) is a 2016 Indian Hindi-language romantic drama film written and directed by Radhika Rao and Vinay Sapru. Produced by Deepak Mukut, the film stars Harshvardhan Rane and Mawra Hocane in their Hindi film debuts, with Anurag Sinha, Manish Chaudhari, Murli Sharma and Sudesh Berry."
+  },
+  {
+    "ts": 1765446149,
+    "type": "system",
+    "command": "server_voice_start",
+    "reply": "started"
+  },
+  {
+    "ts": 1765446150,
+    "type": "system",
+    "command": "server_voice_stop",
+    "reply": "stopping"
+  },
+  {
+    "ts": 1765446158,
+    "type": "text",
+    "command": "open YouTube and search Sanam"
+  },
+  {
+    "ts": 1765446163,
+    "type": "system",
+    "command": "ai_fallback",
+    "reply": "Gemini library loaded. / Gemini API key present. / Last Gemini error: generate_content error: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'Your API key was reported as leaked. Please use another API key.', 'status': 'PERMISSION_DENIED'}}"
+  },
+  {
+    "ts": 1765446163,
+    "type": "reply",
+    "command": "open YouTube and search Sanam",
+    "reply": "I cannot reach any AI service right now. (Gemini library loaded. / Gemini API key present. / Last Gemini error: generate_content error: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'Your API key was reported as leaked. Please use another API key.', 'status': 'PERMISSION_DENIED'}})"
+  },
+  {
+    "ts": 1765446178,
+    "type": "text",
+    "command": "what is artificial intelligence"
+  },
+  {
+    "ts": 1765446184,
+    "type": "reply",
+    "command": "what is artificial intelligence",
+    "reply": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is a field of research in computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals."
+  },
+  {
+    "ts": 1765446190,
+    "type": "system",
+    "command": "server_voice_start",
+    "reply": "started"
+  },
+  {
+    "ts": 1765446191,
+    "type": "system",
+    "command": "server_voice_stop",
+    "reply": "stopping"
+  },
+  {
+    "ts": 1765446193,
+    "type": "system",
+    "command": "server_voice_stop",
+    "reply": "stopping"
+  },
+  {
+    "ts": 1765446229,
+    "type": "text",
+    "command": "open youtube"
+  },
+  {
+    "ts": 1765446234,
+    "type": "system",
+    "command": "ai_fallback",
+    "reply": "Gemini library loaded. / Gemini API key present. / Last Gemini error: generate_content error: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'Your API key was reported as leaked. Please use another API key.', 'status': 'PERMISSION_DENIED'}}"
+  },
+  {
+    "ts": 1765446234,
+    "type": "reply",
+    "command": "open youtube",
+    "reply": "I cannot reach any AI service right now. (Gemini library loaded. / Gemini API key present. / Last Gemini error: generate_content error: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'Your API key was reported as leaked. Please use another API key.', 'status': 'PERMISSION_DENIED'}})"
+  },
+  {
+    "ts": 1765446256,
+    "type": "system",
+    "command": "server_voice_start",
+    "reply": "started"
+  },
+  {
+    "ts": 1765446259,
+    "type": "system",
+    "command": "server_voice_stop",
+    "reply": "stopping"
+  },
+  {
+    "ts": 1765449321,
+    "type": "text",
+    "command": "open YouTube"
+  },
+  {
+    "ts": 1765449326,
+    "type": "system",
+    "command": "ai_fallback",
+    "reply": "Gemini library loaded. / Gemini API key present. / Last Gemini error: generate_content error: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'Generative Language API has not been used in project 695482761587 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=695482761587 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.', 'status': 'PERMISSION_DENIED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'SERVICE_DISABLED', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com', 'activationUrl': 'https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=695482761587', 'containerInfo': '695482761587', 'serviceTitle': 'Generative Language API', 'consumer': 'projects/695482761587'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'Generative Language API has not been used in project 695482761587 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=695482761587 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.'}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Google developers console API activation', 'url': 'https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=695482761587'}]}]}}"
+  },
+  {
+    "ts": 1765449326,
+    "type": "reply",
+    "command": "open YouTube",
+    "reply": "I cannot reach any AI service right now. (Gemini library loaded. / Gemini API key present. / Last Gemini error: generate_content error: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'Generative Language API has not been used in project 695482761587 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=695482761587 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.', 'status': 'PERMISSION_DENIED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'SERVICE_DISABLED', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com', 'activationUrl': 'https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=695482761587', 'containerInfo': '695482761587', 'serviceTitle': 'Generative Language API', 'consumer': 'projects/695482761587'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'Generative Language API has not been used in project 695482761587 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=695482761587 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.'}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Google developers console API activation', 'url': 'https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=695482761587'}]}]}})"
+  },
+  {
+    "ts": 1765449360,
+    "type": "system",
+    "command": "server_voice_start",
+    "reply": "started"
+  },
+  {
+    "ts": 1765449361,
+    "type": "system",
+    "command": "server_voice_stop",
+    "reply": "stopping"
+  },
+  {
+    "ts": 1765450629,
+    "type": "text",
+    "command": "open YouTube"
+  },
+  {
+    "ts": 1765450635,
+    "type": "reply",
+    "command": "open YouTube",
+    "reply": "Opening YouTube now."
+  },
+  {
+    "ts": 1765450682,
+    "type": "text",
+    "command": "open youtube"
+  },
+  {
+    "ts": 1765450686,
+    "type": "reply",
+    "command": "open youtube",
+    "reply": "Opening YouTube now."
+  },
+  {
+    "ts": 1765450694,
+    "type": "text",
+    "command": "open google"
+  },
+  {
+    "ts": 1765450699,
+    "type": "reply",
+    "command": "open google",
+    "reply": "Just open your web browser and type google.com into the address bar. Then, press Enter to visit the site."
+  },
+  {
+    "ts": 1765468936,
+    "type": "text",
+    "command": "open YouTube"
+  },
+  {
+    "ts": 1765468942,
+    "type": "reply",
+    "command": "open YouTube",
+    "reply": "Opening YouTube takes you to its main page, where you can browse a feed of recommended videos. From there, you can search for content, view subscriptions, or explore different channels."
+  },
+  {
+    "ts": 1765471067,
+    "type": "text",
+    "command": "YouTube"
+  },
+  {
+    "ts": 1765471073,
+    "type": "reply",
+    "command": "YouTube",
+    "reply": "YouTube is a massive online platform where people can watch, upload, and share videos on nearly any topic imaginable. It serves as a global hub for entertainment, education, news, and creator content."
+  },
+  {
+    "ts": 1765471080,
+    "type": "text",
+    "command": "open YouTube"
+  },
+  {
+    "ts": 1765471106,
+    "type": "reply",
+    "command": "open YouTube",
+    "reply": "Opening youtube"
+  },
+  {
+    "ts": 1765471140,
+    "type": "text",
+    "command": "search YouTube for lofi"
+  },
+  {
+    "ts": 1765471152,
+    "type": "reply",
+    "command": "search YouTube for lofi",
+    "reply": "Searching lofi for youtube"
+  },
+  {
+    "ts": 1765471183,
+    "type": "text",
+    "command": "open YouTube and search"
+  },
+  {
+    "ts": 1765471194,
+    "type": "reply",
+    "command": "open YouTube and search",
+    "reply": "Opening search for youtube and search"
+  },
+  {
+    "ts": 1765471827,
+    "type": "text",
+    "command": "and search Sanam Teri"
+  },
+  {
+    "ts": 1765471833,
+    "type": "reply",
+    "command": "and search Sanam Teri",
+    "reply": "Searching for Sanam Teri now. This typically refers to the song or movie \"Sanam Teri Kasam.\""
+  },
+  {
+    "ts": 1765471849,
+    "type": "text",
+    "command": "YouTube and search Sanam Teri Kasam"
+  },
+  {
+    "ts": 1765471854,
+    "type": "reply",
+    "command": "YouTube and search Sanam Teri Kasam",
+    "reply": "You can easily find videos for \"Sanam Teri Kasam\" by searching that phrase directly on YouTube. Just type it into the search bar there."
+  },
+  {
+    "ts": 1765471864,
+    "type": "text",
+    "command": "open YouTube and search Sanam Teri Kasam"
+  },
+  {
+    "ts": 1765471885,
+    "type": "reply",
+    "command": "open YouTube and search Sanam Teri Kasam",
+    "reply": "Opened youtube and searched for 'sanam teri kasam'"
+  },
+  {
+    "ts": 1765471908,
+    "type": "text",
+    "command": "open LinkedIn and search sobuj Dhale"
+  },
+  {
+    "ts": 1765471929,
+    "type": "reply",
+    "command": "open LinkedIn and search sobuj Dhale",
+    "reply": "Opened linkedin and searched for 'sobuj dhale'"
+  },
+  {
+    "ts": 1765471951,
+    "type": "text",
+    "command": "what is artificial intelligence"
+  },
+  {
+    "ts": 1765471956,
+    "type": "reply",
+    "command": "what is artificial intelligence",
+    "reply": "Artificial intelligence involves teaching machines to perform tasks that typically require human intelligence. This includes abilities like learning, reasoning, and problem-solving."
+  },
+  {
+    "ts": 1765471968,
+    "type": "text",
+    "command": "what is artificial intelligence"
+  },
+  {
+    "ts": 1765471971,
+    "type": "system",
+    "command": "server_voice_start",
+    "reply": "started"
+  },
+  {
+    "ts": 1765471973,
+    "type": "reply",
+    "command": "what is artificial intelligence",
+    "reply": "Artificial intelligence is when computers or machines are programmed to simulate human intelligence, allowing them to learn, reason, and solve problems. It enables them to perform tasks that typically require human cognitive abilities."
+  },
+  {
+    "ts": 1765472004,
+    "type": "system",
+    "command": "server_voice_stop",
+    "reply": "stopping"
+  },
+  {
+    "ts": 1765473328,
+    "type": "text",
+    "command": "time"
+  },
+  {
+    "ts": 1765473328,
+    "type": "reply",
+    "command": "time",
+    "reply": "The time is 10:45 PM on 2025-12-11"
+  },
+  {
+    "ts": 1765475729,
+    "type": "text",
+    "command": "YouTube and search Sanam"
+  },
+  {
+    "ts": 1765475734,
+    "type": "reply",
+    "command": "YouTube and search Sanam",
+    "reply": "Sanam refers to a popular Indian pop-rock band known for their covers of old Bollywood songs and original music. People primarily search for their music videos and live performances on YouTube."
+  },
+  {
+    "ts": 1765475745,
+    "type": "text",
+    "command": "open YouTube and search Sanam Teri Kasam"
+  },
+  {
+    "ts": 1765475766,
+    "type": "reply",
+    "command": "open YouTube and search Sanam Teri Kasam",
+    "reply": "Opened youtube and searched for 'sanam teri kasam'"
+  },
+  {
+    "ts": 1765519326,
+    "type": "text",
+    "command": "open google"
+  },
+  {
+    "ts": 1765519346,
+    "type": "reply",
+    "command": "open google",
+    "reply": "Opening google"
+  },
+  {
+    "ts": 1765608563,
+    "type": "text",
+    "command": "what is artificial intelligence"
+  },
+  {
+    "ts": 1765608567,
+    "type": "text",
+    "command": "open youtube"
+  },
+  {
+    "ts": 1765608570,
+    "type": "reply",
+    "command": "what is artificial intelligence",
+    "reply": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is a field of research in computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals."
+  },
+  {
+    "ts": 1765608578,
+    "type": "text",
+    "command": "open youtube"
+  },
+  {
+    "ts": 1765608592,
+    "type": "reply",
+    "command": "open youtube",
+    "reply": "Opening youtube"
+  },
+  {
+    "ts": 1765608593,
+    "type": "reply",
+    "command": "open youtube",
+    "reply": "Opening youtube"
+  },
+  {
+    "ts": 1765608601,
+    "type": "text",
+    "command": "time"
+  },
+  {
+    "ts": 1765608601,
+    "type": "reply",
+    "command": "time",
+    "reply": "The time is 12:20 PM on 2025-12-13"
+  },
+  {
+    "ts": 1765608608,
+    "type": "text",
+    "command": "what is artificial intelligence"
+  },
+  {
+    "ts": 1765608608,
+    "type": "reply",
+    "command": "what is artificial intelligence",
+    "reply": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is a field of research in computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals."
+  },
+  {
+    "ts": 1765608615,
+    "type": "text",
+    "command": "what is artificial intelligence"
+  },
+  {
+    "ts": 1765608615,
+    "type": "reply",
+    "command": "what is artificial intelligence",
+    "reply": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is a field of research in computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals."
+  },
+  {
+    "ts": 1765608638,
+    "type": "text",
+    "command": "What is Maschine Learning"
+  },
+  {
+    "ts": 1765608645,
+    "type": "reply",
+    "command": "What is Maschine Learning",
+    "reply": "Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalise to unseen data, and thus perform tasks without explicit instructions. Within a subdiscipline in machine learning, advances in the field of deep learning have allowed neural networks, a class of statistical algorithms, to surpass many previous machine learning approaches in performance."
+  }
+]

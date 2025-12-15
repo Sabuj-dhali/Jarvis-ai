@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{% block title %}Jarvis AI{% endblock %}</title>
+
+  <!-- Bootstrap CSS (stable v5 CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Chart.js (used by dashboard) -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+  <!-- App CSS (your custom file; keeps previous overrides) -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+
+  <!-- Inline theme + layout helpers (feel free to extract to css/style.css) -->
+  <style>
+    /* ---------------------------
+       Theme variables (light/dark)
+       --------------------------- */
+    :root{
+      --bg: #f7f9fc;
+      --card: #ffffff;
+      --muted: #6c7a89;
+      --text: #0b2545;
+      --accent: #0b2545; /* primary accent */
+      --accent-2: #2ee6b6;
+      --nav-bg: linear-gradient(90deg, rgba(11,37,69,0.95), rgba(11,37,69,0.85));
+      --glass: rgba(255,255,255,0.6);
+      --shadow-weak: 0 6px 20px rgba(8,18,34,0.06);
+      --glass-border: rgba(11,37,69,0.06);
+      --footer-bg: linear-gradient(180deg,#eef6ff,#f8fbff);
+    }
+
+    body.dark{
+      --bg: #071324;
+      --card: #0b1530;
+      --muted: #9fb2c7;
+      --text: #e6f7ff;
+      --accent: #2ee6b6;
+      --accent-2: #63aef3;
+      --nav-bg: linear-gradient(90deg, rgba(2,10,20,0.96), rgba(5,18,32,0.96));
+      --glass: rgba(255,255,255,0.03);
+      --shadow-weak: 0 8px 28px rgba(3,10,20,0.6);
+      --glass-border: rgba(255,255,255,0.03);
+      --footer-bg: linear-gradient(180deg,#041025,#06182b);
+    }
+
+    /* page */
+    html,body { height:100%; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      transition: background .35s ease, color .35s ease;
+      -webkit-font-smoothing:antialiased;
+    }
+    main.container { max-width:1200px; }
+
+    /* cards and heroes */
+    .card, .hero {
+      background: linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.3));
+      background-color: var(--card);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--shadow-weak);
+      transition: background .35s, transform .18s, box-shadow .18s;
+    }
+    body.dark .card, body.dark .hero {
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    }
+    .card:hover { transform: translateY(-4px); }
+
+    .small-muted { font-size: .92rem; color: var(--muted); }
+
+    /* ---------- NAVBAR ---------- */
+    #mainNavbar {
+      backdrop-filter: blur(6px) saturate(1.05);
+      background: var(--nav-bg);
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+      transition: background .35s ease, box-shadow .25s;
+    }
+    #mainNavbar .navbar-brand { font-weight:700; letter-spacing:.2px; color:var(--accent-2); }
+    #mainNavbar .nav-link { color: rgba(255,255,255,0.9); font-weight:500; }
+    #mainNavbar .nav-link:hover { color: var(--accent-2); }
+
+    /* animated robot badge */
+    .brand-badge {
+      width:40px; height:40px; display:inline-grid; place-items:center;
+      border-radius:10px; background: linear-gradient(135deg,var(--accent),var(--accent-2));
+      box-shadow: 0 6px 18px rgba(46,230,182,0.12), inset 0 -6px 16px rgba(0,0,0,0.08);
+      transform-origin:center center;
+      animation: float 4s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%{ transform: translateY(0) rotate(0deg); }
+      50%{ transform: translateY(-5px) rotate(-2deg); }
+      100%{ transform: translateY(0) rotate(0deg); }
+    }
+    .brand-title { color: white; margin-left:8px; font-size:1rem; font-weight:700; display:inline-block; }
+
+    /* navbar actions: pill buttons */
+    .nav-action-btn {
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: .88rem;
+      font-weight:600;
+    }
+
+    /* responsive tweaks for navbar brand text */
+    @media (max-width:480px){
+      .brand-title { display:none; }
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      padding: 22px;
+      border-radius: 12px;
+      background: linear-gradient(180deg, rgba(11,37,69,0.04), rgba(11,37,69,0.00));
+    }
+    body.dark .hero { background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); }
+
+    /* ---------- FOOTER ---------- */
+    footer.site-footer {
+      margin-top:40px;
+      padding: 36px 12px;
+      background: var(--footer-bg);
+      color: var(--muted);
+      border-top: 1px solid rgba(0,0,0,0.04);
+    }
+    footer .social-btn {
+      min-width:44px; height:44px; display:inline-grid; place-items:center;
+      border-radius:8px; background: rgba(255,255,255,0.06);
+      color:var(--text); margin-right:8px;
+      transition: transform .15s, background .15s;
+    }
+    footer .social-btn:hover { transform: translateY(-4px); background: rgba(255,255,255,0.08); }
+
+    /* decorative wave */
+    .footer-wave { display:block; width:100%; height:60px; overflow:hidden; line-height:0; transform:translateY(1px); }
+    .footer-wave svg { width:100%; height:100%; display:block; }
+
+    /* small helpers */
+    .card-compact { border-radius: 10px; padding: 12px; }
+    .shortcut-btn { cursor: pointer; text-align: left; }
+    .glass { background: var(--glass); border:1px solid var(--glass-border); border-radius:12px; padding:12px; }
+
+    /* toast container override (consistent with theme) */
+    .jf_toast_item { background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.82)); color:var(--text); }
+    body.dark .jf_toast_item { background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02)); color:var(--text); }
+
+    /* subtle entrance animation for content */
+    .page-fade-in { animation: pageFade .45s ease both; }
+    @keyframes pageFade { from { opacity:0; transform: translateY(6px); } to { opacity:1; transform:translateY(0);} }
+
+  </style>
+</head>
+
+<body class="page-fade-in">
+<!-- NAVBAR -->
+<nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="/" aria-label="Jarvis Home">
+      <span class="brand-badge" aria-hidden="true">
+        <i class="fa-solid fa-robot" style="color:rgba(255,255,255,0.98);font-size:18px;"></i>
+      </span>
+      <span class="brand-title">Jarvis AI</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu"
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div id="navMenu" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="/dashboard" class="nav-link">Dashboard</a></li>
+        <li class="nav-item"><a href="/about" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="/contact" class="nav-link">Contact</a></li>
+
+        <li class="nav-item ms-3 d-flex align-items-center">
+          <div class="d-flex align-items-center gap-2">
+            <!-- Dark mode toggle (kept id so your JS continues to work) -->
+            <button id="darkToggle" class="btn btn-sm nav-action-btn" aria-pressed="false" title="Toggle dark mode">
+              <i class="fa-solid fa-moon" aria-hidden="true"></i>
+              <span class="d-none d-md-inline ms-2">Theme</span>
+            </button>
+
+            <!-- Logs button -->
+            <a class="btn btn-sm btn-outline-light nav-action-btn d-none d-lg-inline-flex align-items-center" href="/api/logs/download" title="Download logs (CSV)">
+              <i class="fa-solid fa-download me-2"></i> Logs
+            </a>
+
+            <!-- Voice backend toggle placeholder (JS will control visibility/state) -->
+            <button id="backendVoiceToggle" class="btn btn-sm btn-outline-warning nav-action-btn d-none" title="Backend voice toggle">Backend</button>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- MAIN -->
+<main class="container py-4">
+  {% block content %}{% endblock %}
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <!-- decorative wave -->
+  <div class="footer-wave" aria-hidden="true">
+    <svg viewBox="0 0 1200 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,20 C150,60 350,0 600,30 C850,60 1050,10 1200,30 L1200,60 L0,60 Z"
+            fill="rgba(255,255,255,0.06)"></path>
+    </svg>
+  </div>
+
+  <div class="container">
+    <div class="row align-items-center gy-3">
+      <div class="col-md-6 d-flex align-items-center gap-3">
+        <div style="width:54px;height:54px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent-2));box-shadow:0 8px 30px rgba(46,230,182,0.12);">
+          <i class="fa-solid fa-robot" style="color:white;font-size:22px;"></i>
+        </div>
+        <div>
+          <div style="font-weight:700;color:var(--text);">Jarvis AI</div>
+          <small class="small-muted">Your local, privacy-first desktop assistant.</small>
+        </div>
+      </div>
+
+      <div class="col-md-6 text-md-end">
+        <div class="mb-2">
+          <a class="social-btn" href="#" aria-label="GitHub">
+            <span class="social-btn" style="display:inline-grid;place-items:center;border-radius:8px;padding:8px 10px;background:transparent;">
+              <i class="fa-brands fa-github" style="font-size:16px;color:var(--text)"></i>
+            </span>
+          </a>
+          <a class="social-btn" href="#" aria-label="Twitter">
+            <span class="social-btn" style="display:inline-grid;place-items:center;border-radius:8px;padding:8px 10px;background:transparent;">
+              <i class="fa-brands fa-x-twitter" style="font-size:16px;color:var(--text)"></i>
+            </span>
+          </a>
+          <a class="social-btn" href="#" aria-label="LinkedIn">
+            <span class="social-btn" style="display:inline-grid;place-items:center;border-radius:8px;padding:8px 10px;background:transparent;">
+              <i class="fa-brands fa-linkedin" style="font-size:16px;color:var(--text)"></i>
+            </span>
+          </a>
+        </div>
+
+        <div class="small-muted">© {{ 2025 }} Jarvis AI — Built with Flask</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Scripts: Bootstrap bundle then app script -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+<!-- App front-end logic (keeps your existing JS hooks) -->
+<script src="{{ url_for('static', filename='js/jarvis_front.js') }}"></script>
+
+<!-- quick client-side dark-mode init (keeps in sync with your localStorage flag used by jarvis_front.js) -->
+<script>
+  (function(){
+    try {
+      const saved = localStorage.getItem('jarvis_dark');
+      if (saved === 'true') document.body.classList.add('dark');
+      else document.body.classList.remove('dark');
+    } catch(e){}
+    // add small keyboard hint: Ctrl/Cmd+D toggles dark mode (jarvis_front.js already listens for this)
+    document.addEventListener('keydown', (e)=> {
+      if ((e.ctrlKey || e.metaKey) && e.key === 'd') {
+        document.getElementById('darkToggle')?.click();
+      }
+    });
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+Flask>=2.0
+Flask-Cors
+pyttsx3
+SpeechRecognition
+wikipedia
+pywhatkit
+pyautogui
+pyperclip
+google-cloud-genai
